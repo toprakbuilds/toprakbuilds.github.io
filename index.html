@@ -761,7 +761,12 @@ input[type="range"].progress-bar::-webkit-slider-thumb {
             <section class="scroll-section" data-index="0">
                 <div class="flex items-center justify-center min-h-screen">
                     <div class="relative z-10 w-full max-w-2xl" id="card-group">
-
+<div class="flex justify-center mb-6">
+    <a href="portofolio.html" class="portfolio-link-mini">
+        <i class="ri-arrow-right-up-line"></i>
+        <span>Portofolyom</span>
+    </a>
+</div>
                         <div class="profile-card profile-card-vertical rounded-lg pb-8 flex flex-col items-center mt-[-56px]" id="profile-card-vertical">
                             <div id="profile-banner" class="w-full h-28 md:h-36 rounded-t-lg overflow-hidden mb-[-56px] relative flex items-end justify-center">
                                 <img id="banner-image" src="" alt="Banner" class="w-full h-full object-cover absolute inset-0 z-0" style="display: none;">
@@ -845,6 +850,50 @@ input[type="range"].progress-bar::-webkit-slider-thumb {
                         </div>
 
                         <style>
+/* Portofolyom Bağlantı Stili */
+.portfolio-link-mini {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 16px;
+    background: rgba(24, 24, 27, 0.4); /* Zinc-900 tonu */
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 9999px;
+    backdrop-filter: blur(10px);
+    text-decoration: none;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.portfolio-link-mini span {
+    font-size: 10px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #71717a; /* Zinc-400 */
+    transition: color 0.3s;
+}
+
+.portfolio-link-mini i {
+    font-size: 12px;
+    color: #52525b;
+    transition: transform 0.3s, color 0.3s;
+}
+
+/* Hover (Üzerine Gelince) Efektleri */
+.portfolio-link-mini:hover {
+    border-color: rgba(255, 255, 255, 0.2);
+    background: rgba(39, 39, 42, 0.6);
+    transform: translateY(-2px);
+}
+
+.portfolio-link-mini:hover span {
+    color: #ffffff;
+}
+
+.portfolio-link-mini:hover i {
+    color: #ffffff;
+    transform: translate(2px, -2px); /* İkonu çapraz yukarı kaydırır */
+}
                             #album-btn {
                                 position: absolute; top: 8px; right: 12px;
                                 background: none; border: none; color: #fff; font-size: 12px;
