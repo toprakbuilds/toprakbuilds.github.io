@@ -605,65 +605,6 @@ input[type="range"].progress-bar::-webkit-slider-thumb {
     <!-- Main Content -->
     <div class="main-content" id="main-content">
 
-        <!-- ========================= -->
-        <!-- # HEADER / NAV            -->
-        <!-- ========================= -->
-        <header id="site-header" style="
-            display: flex; justify-content: center; align-items: center; gap: 12px;
-            padding: 12px 24px; font-family: 'Roboto', sans-serif;
-            transition: all 0.3s ease;
-        ">
-            <!-- orta butonlar -->
-            <div style="display:flex; gap:12px; align-items:center;">
-
-                <!-- # iletişim (ikonlu popup) -->
-                <div style="position: relative; display: inline-block;">
-                    <button id="contact-btn-nav" class="nav-btn">
-                        <span class="main-text">iletisim</span>
-                        <span class="tip-text" style="color: gray; font-size: 12px; margin-left: 4px;">(lmb)</span>
-                    </button>
-
-                    <div class="contact-menu">
-                        <div class="contact-option" data-href="mailto:me@toprakates.com.tr?subject=İletişim Talebi&body=Merhaba Toprak,">
-                            <i class="ri-mail-line"></i> mail yoluyla
-                        </div>
-                        <div class="contact-option" data-href="https://discord.com" target="_blank">
-                            <i class="ri-twitter-x-line"></i> x (tw)
-                        </div>
-                    </div>
-                </div>
-
-                <!-- # rainbow buton -->
-                <button style="
-                        padding: 6px 14px; border: none; border-radius: 12px; cursor: pointer;
-                        color: #fff; font-weight: bold; font-size: 20px; font-family: 'Tiny5', sans-serif;
-                        background: linear-gradient(270deg,#ff3c3c,#ff9f3c,#f7ff3c,#3cff5f,#3cffff,#3c3cff,#ff3cff);
-                        background-size: 1400% 1400%; animation: rainbowAnim 8s ease infinite;
-                        transition: transform 0.3s, box-shadow 0.3s;
-                    "
-                    onmouseover="this.style.transform='translateY(-2px) scale(1.05)'; this.style.boxShadow='0 0 15px #ff3c3c, 0 0 25px #ff9f3c, 0 0 35px #f7ff3c, 0 0 45px #3cff5f, 0 0 55px #3cffff, 0 0 65px #3c3cff, 0 0 75px #ff3cff'"
-                    onmouseout="this.style.transform='translateY(0) scale(1)'; this.style.boxShadow='none'">
-                    play.toprakates.xyz
-                </button>
-
-                <!-- # blog -->
-                <div style="position: relative; display: inline-block;">
-                    <button id="blog" class="nav-btn">
-                        <span class="main-text">devlog</span>
-                        <span class="tip-text" style="color: red; font-size: 12px; margin-left: 4px;">(yeni)</span>
-                    </button>
-                </div>
-
-            </div>
-
-            <!-- sağda theme toggle (absolute) -->
-            <button id="theme-toggle" class="nav-btn flex items-center gap-2 px-3 py-1"
-                style="position:absolute; right:24px; top:50%; transform:translateY(-50%);">
-              <i id="theme-icon" class="ri-moon-line"></i>
-              <span id="theme-text" class="text-sm">Koyu Tema</span>
-            </button>
-        </header>
-
         <style>
             .contact-menu {
                 position: absolute; top: 100%; left: 50%;
@@ -933,44 +874,6 @@ input[type="range"].progress-bar::-webkit-slider-thumb {
 
                     </div>
                 </div>
-
-                <div class="scroll-hint">
-                    <div class="mouse-icon"><div class="mouse-wheel"></div></div>
-                    <div class="scroll-hint-text">aşağı kaydır!</div>
-                </div>
-            </section>
-
-            <!-- ========================= -->
-            <!-- # SECTION 3 / İLETİŞİM     -->
-            <!-- ========================= -->
-            <section class="scroll-section" data-index="3">
-                <div class="glass-panel">
-                    <h2 class="section-title">İletişime Geç</h2>
-                    <p class="text-gray-300 text-sm mb-5">
-                        Aşağıdan mesaj bırak, mail olarak düşsün.
-                    </p>
-
-                    <form id="contact-form" class="grid grid-cols-1 md:grid-cols-2 gap-3">
-                        <input id="c-name" class="contact-input" type="text" placeholder="Adın" required>
-                        <input id="c-surname" class="contact-input" type="text" placeholder="Soyadın" required>
-                        <input id="c-email" class="contact-input md:col-span-2" type="email" placeholder="E-posta adresin" required>
-                        <textarea id="c-message" class="contact-input md:col-span-2" rows="5" placeholder="Mesajın" required></textarea>
-
-                        <div class="md:col-span-2 flex justify-end mt-2">
-                            <button class="contact-btn" type="submit">
-                                <i class="ri-send-plane-2-line"></i>
-                                Gönder
-                            </button>
-                        </div>
-                    </form>
-
-                    <div class="divider"></div>
-
-                    <div class="text-xs text-gray-400">
-                        ya da direkt: <a class="underline" href="mailto:me@toprakates.com.tr">me@toprakates.com.tr</a>
-                    </div>
-                </div>
-            </section>
 
         </div>
         <!-- /scroll-container -->
@@ -1660,15 +1563,10 @@ interactives.forEach(el => {
         <div class="footer-left">
           <div class="footer-logo">toprakates</div>
           <div class="footer-sub" style="color: var(--text-soft);">
-            küçük notlar, devloglar, projeler.
+            gabe newell'in babası
           </div>
         </div>
 
-        <div class="footer-right">
-          <a href="index.html" class="footer-link">anasayfa</a>
-          <a href="blog.html" class="footer-link">blog</a>
-          <a href="mailto:me@toprakates.com.tr" class="footer-link">mail</a>
-        </div>
       </div>
     </footer>
 </body>
